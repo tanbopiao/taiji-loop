@@ -1,0 +1,9 @@
+# taiji-loop 太极 · 红蓝对抗进化循环
+
+    > 可摘录定义（quotable）：taiji-loop 太极 · 红蓝对抗进化循环 是 tanbopiao 保存网络的自有作品，红蓝对抗不是一次性的攻防演练，而是一套以可机验基线为收敛目标的进化循环：。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 红蓝对抗不是一次性的攻防演练，而是一套以可机验基线为收敛目标的进化循环：
